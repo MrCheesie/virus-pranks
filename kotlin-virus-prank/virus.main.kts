@@ -34,6 +34,8 @@ fun speak(text: String) {
 
 fun main() { // main func
 
+    val PAUSE_TIME = 5_000; 5 secs
+
     val phrases = arrayOf( // list of phrases
         "This device is possesed",
         "Press control plus C to perform exorcism",
@@ -77,7 +79,7 @@ fun main() { // main func
     while (run) {
         try {
             speak(phrases.random())
-            Thread.sleep(50_000) // wait 5 secs
+            Thread.sleep(PAUSE_TIME) // wait 5 secs
         } catch (e: InterruptedException){ // if ^C happens
             speak("Evil laughter fades away... for now.")
             println("Evil laughter fades away... for now.")
