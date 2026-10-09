@@ -2,3 +2,11 @@
 .DS_Store
 .venv
 .env
+
+# ignore everything in target except release/
+rust-virus-prank/target/*
+!rust-virus-prank/target/release/
+
+# ignore everythingin release except built file
+rust-virus-prank/target/release/*
+!rust-virus-prank/target/release/rust-virus-prank
